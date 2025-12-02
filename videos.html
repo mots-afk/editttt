@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cedrick | Video Samples</title>
+
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="animate/animate.min.css">
+
+<style>
+/* ---------- GENERAL ---------- */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('images/videos-bg.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    scroll-behavior: smooth;
+}
+
+/* Overlay for readability */
+.overlay {
+    position: fixed;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* Page Container */
+.container-videos {
+    position: relative;
+    z-index: 2;
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Heading */
+.page-title {
+    color: #fff;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+}
+
+/* Video Cards Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Video Card */
+.video-card {
+    position: relative;
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(6px);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.video-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(255,255,255,0.2);
+}
+
+/* Video Title */
+.video-title {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.3rem;
+    text-align: center;
+    padding: 15px 0 0 0;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.6);
+}
+
+/* Thumbnail */
+.video-card img {
+    width: 100%;
+    display: block;
+    border-radius: 0 0 20px 20px;
+}
+
+/* Play Button */
+.play-btn {
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    color: #ffc107;
+    background: rgba(0,0,0,0.5);
+    padding: 15px 20px;
+    border-radius: 50%;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.video-card:hover .play-btn {
+    transform: translate(-50%, -50%) scale(1.2);
+    box-shadow: 0 10px 25px rgba(255,193,7,0.7);
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin: 40px auto 0 auto;
+    padding: 12px 40px;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    text-align: center;
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+    color: #000;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.back-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(255,204,51,0.6);
+}
+
+/* ---------- FAST ANIMATIONS ---------- */
+.animate__animated {
+    --animate-duration: 0.8s;
+}
+</style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container-videos">
+    <h1 class="page-title animate__animated animate__fadeInDown">My Video Samples</h1>
+
+    <div class="video-grid animate__animated animate__fadeInUp">
+        <!-- SAMPLE 1 -->
+        <div class="video-card">
+            <p class="video-title">Sample 1</p>
+            <img src="images/sample1.jpg" alt="Sample 1">
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="play-btn">&#9658;</a>
+        </div>
+
+        <!-- SAMPLE 2 -->
+        <div class="video-card">
+            <p class="video-title">Sample 2</p>
+            <img src="images/sample2.jpg" alt="Sample 2">
+            <a href="#" target="_blank" class="play-btn">&#9658;</a>
+        </div>
+
+        <!-- SAMPLE 3 -->
+        <div class="video-card">
+            <p class="video-title">Sample 3</p>
+            <img src="images/sample3.jpg" alt="Sample 3">
+            <a href="#" target="_blank" class="play-btn">&#9658;</a>
+        </div>
+
+        <!-- Add more samples as needed -->
+    </div>
+
+    <a href="index.html" class="back-btn animate__animated animate__fadeInUp">Back to Main Page</a>
+</div>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

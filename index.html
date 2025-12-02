@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cedrick | Video Editor Portfolio</title>
+
+<!-- Bootstrap & Animate.css -->
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="animate/animate.min.css">
+
+<style>
+/* ---------- GENERAL ---------- */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #000;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: url('images/hero-bg.jpg') center/cover no-repeat;
+    overflow: hidden;
+}
+
+/* Overlay for readability */
+.hero .overlay {
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+/* Glass panel */
+.hero-content.panel {
+    position: relative;
+    z-index: 2;
+    background: rgba(0,0,0,0.35);
+    padding: 50px 35px;
+    border-radius: 25px;
+    max-width: 750px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.7);
+    transition: transform 0.3s;
+}
+.hero-content.panel:hover {
+    transform: translateY(-5px);
+}
+
+/* Profile Image */
+.hero-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    margin-bottom: 25px;
+}
+
+/* Hero Text */
+.hero-name {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-top: 15px;
+    text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+}
+.hero-role {
+    font-size: 1.8rem;
+    margin-top: 10px;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.6);
+}
+.hero-bio {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-top: 20px;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+}
+
+/* ---------- BUTTON STYLES ---------- */
+.btn-custom {
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 14px 35px;
+    border-radius: 50px;
+    border: none;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-custom::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.15);
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover::before {
+    left: 0;
+}
+
+/* Video Button */
+.btn-warning.btn-custom {
+    background: linear-gradient(135deg, #ffb347, #ffcc33); /* gold gradient */
+    color: #000;
+}
+.btn-warning.btn-custom:hover {
+    background: linear-gradient(135deg, #ffd966, #ffb347);
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(255,204,51,0.6);
+}
+
+/* Social Buttons */
+.btn-danger.btn-custom {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b); /* pink-red gradient */
+    color: #fff;
+}
+.btn-danger.btn-custom:hover {
+    background: linear-gradient(135deg, #ff6f91, #ff416c);
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(255,65,108,0.5);
+}
+
+.btn-primary.btn-custom {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* blue gradient */
+    color: #fff;
+}
+.btn-primary.btn-custom:hover {
+    background: linear-gradient(135deg, #3a6ea5, #1e3c72);
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(30,60,114,0.5);
+}
+
+/* Social Buttons Container */
+.socials a {
+    margin: 8px;
+}
+
+/* ---------- FASTER ANIMATION OVERRIDES ---------- */
+.animate__animated {
+    --animate-duration: 0.8s; /* faster animations */
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero d-flex flex-column justify-content-center align-items-center text-center">
+    <div class="overlay"></div>
+
+    <div class="hero-content panel animate__animated animate__fadeIn">
+        <!-- PROFILE IMAGE -->
+        <img src="images/profile.jpg" alt="Cedrick" class="hero-img animate__animated animate__zoomIn">
+
+        <!-- NAME -->
+        <h1 class="hero-name animate__animated animate__fadeInDown">Cedrick S. Alejo</h1>
+
+        <!-- ROLE -->
+        <p class="hero-role animate__animated animate__fadeInUp">Student | Video Editor</p>
+
+        <!-- BIO -->
+        <p class="hero-bio animate__animated animate__fadeInUp">
+          Hey! I’m Cedrick, a 2nd-year college student who loves editing videos. I’m always exploring new ways to tell stories through motion graphics and video editing. Below, you’ll find a bit about me and some of my favorite work — feel free to check it out!
+        </p>
+
+        <!-- SOCIALS -->
+        <div class="socials animate__animated animate__fadeInUp">
+            <a href="https://www.instagram.com/datboyy_ced" target="_blank" class="btn btn-danger btn-custom">Instagram</a>
+            <a href="https://www.facebook.com/datboycedd/" target="_blank" class="btn btn-primary btn-custom">Facebook</a>
+            <a href="https://www.youtube.com" target="_blank" class="btn btn-danger btn-custom">YouTube</a>
+        </div>
+
+        <!-- GO TO VIDEOS -->
+        <a href="videos.html" class="btn btn-warning btn-custom mt-4 animate__animated animate__bounceIn">
+            View My Video Edits
+        </a>
+    </div>
+</header>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
